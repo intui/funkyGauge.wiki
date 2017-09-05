@@ -8,4 +8,4 @@ Das Projekt besteht aus einer App, die auf einem Raspberry Pi läuft und einer H
 
 Zunächst soll dieses Wiki als Austauschplattform dienen um die Anforderungen an das Projekt zu diskutieren und zu definieren, den Fortschritt der Arbeiten zu dokumentieren und zu koordinieren.
 
-Hier der [Meilensteinplan](Meilensteinplan) und ToDos.
+Im [Meilensteinplan](Meilensteinplan) werden die groben Ausbaustufen des Projektes beschrieben. In den [ToDos](ToDos) werden die konkreten Aufgaben beschrieben.
