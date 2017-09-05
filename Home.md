@@ -1,3 +1,4 @@
+#funkyGauge
 English coming soon. For now the wiki is in German. 
 
 funkyGauge wird ein universelles Gerät zur mechanischen Visualisierung von online Daten.
