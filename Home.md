@@ -1,4 +1,5 @@
 # funkyGauge
+![](https://hackster.imgix.net/uploads/attachments/338181/btwdashboard_hduztdsyYB.png?auto=compress%2Cformat&w=400&h=300&fit=min)
 
 English coming soon. For now the wiki is in German. 
 
