@@ -1,7 +1,7 @@
 English coming soon. For now the wiki is in German. 
 
 # funkyGauge 
-funkyGauge wird ein universelles Gerät zur Visualisierung von online Daten.
+funkyGauge wird ein universelles Gerät zur mechanischen Visualisierung von online Daten.
 Die erste Ausprägung ist das _Twitter Dashboard_ zur Bundestagswahl 2017 in einer Ausprägung, welche die Häufigkeit von Tweets über die einzelnen Parteien anzeigt.
 
 Das Projekt besteht aus einer App, die auf einem Raspberry Pi läuft und einer Hardware, die im wesentlichen aus einer Anzeigetafel mit einer Reihe von Servomotoren besteht, an denen Pfeile zur Visualisierung befestigt sind.
